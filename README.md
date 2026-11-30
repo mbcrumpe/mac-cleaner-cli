@@ -474,3 +474,10 @@ MIT License — see [LICENSE](LICENSE) for details.
 <p align="center">
   Made with ❤️ for Mac users everywhere
 </p>
+
+
+## 🔒 Security
+Review config carefully before applying to production.
+Hardening is your own responsibility.
+## 📄 License
+MIT
